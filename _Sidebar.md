@@ -58,7 +58,3 @@
 
 
 ### Release Notes
-
-[Geth 3.5](./Release-3.5.0-Notes)
-
-[Geth 3.4](./Release-3.4.0-Notes)
