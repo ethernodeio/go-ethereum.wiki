@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="" width="450"/>
-</p>
-
 __Go-Ethereum__ is a Go language implementation of Ethereum Classic, supporting the _original_ blockchain and its philosophy of immutability,  censorship-resistance, and resilient distributed applications.
 
 :telescope: For __general information__ related to Ethereum Classic including:
