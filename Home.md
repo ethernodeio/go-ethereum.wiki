@@ -12,7 +12,7 @@ __Go-Ethereum__ is a Go language implementation of Ethereum Classic, supporting 
 - affiliated APIs
 - DAPP development guides
 
-... please see our [Ethereum Project Main Wiki](https://github.com/ethereumclassic/wiki/wiki) or visit [our website](https://ethereumclassic.github.io).
+... please see our [Ethereum Classic Main Wiki](https://github.com/ethereumclassic/wiki/wiki) or visit [our website](https://ethereumclassic.github.io).
 
 ### Geth
 The main Ethereum Classic client is called Geth (the old english third person singular conjugation of "to go". Quite appropriate given geth is written in [Go](https://golang.org/). Geth is a multipurpose command line tool that runs a full Ethereum Classic node. It offers three interfaces:
